@@ -1,0 +1,8 @@
+{
+  "name": "Heritage Story Weaver",
+  "description": "Identify heritage sites, generate immersive stories in English & Kannada, and discover hidden highlights using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
